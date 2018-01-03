@@ -19,10 +19,11 @@
 
 ### 테스트방법
 PC에서 캡처 이미지 기반으로 확인합니다.
-1. [Colour Contrast Analyser](https://developer.paciellogroup.com/resources/contrastanalyser/) Windows 버전을 설치
 1. CCA(Colour Contrast Analyser) 실행
 1. ‘Image > Screen' 또는 'Select image file' 선택
 1. ‘Screen convent’에서 Simulation 항목에서 ‘Grayscale’ 선택하여 화면 변환
+
+> [Colour Contrast Analyser](https://developer.paciellogroup.com/resources/contrastanalyser/) Windows 버전에서만 가능
 
 ## QA 지표
 ### 오류 수 

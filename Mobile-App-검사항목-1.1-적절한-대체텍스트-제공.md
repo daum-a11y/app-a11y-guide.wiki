@@ -89,11 +89,11 @@ AccessibilityHint : 추가적인 정보(부가설명)가 필요할 경우 제공
 
 ##### Interface Builder 이용하여 요소에 대체 텍스트 적용하는 방법
 * Xcode에서 해당 요소를 선택후 identity inspector 창의 Accessibility 목록에서 제공 가능하다.
- * Accessibility 항목은 Enabled 시킨다.
- * 기본적으로 화면낭독기에서 VoiceOver의 초점을 적용시키려면 Accessibility 속성을 반드시 활성화시켜야 한다.
+  * Accessibility 항목은 Enabled 시킨다.
+  * 기본적으로 화면낭독기에서 VoiceOver의 초점을 적용시키려면 Accessibility 속성을 반드시 활성화시켜야 한다.
 * Label속성에 짧고 명확하게 요소의 기능 및 내용을 제공한다.
- * 대부분의 컨트롤러는 기본 값으로 Accessibility가 활성화 되어 있다. 
- * 하지만 'image'객체는 비활성화 되어 있으므로 'image'객체에 대체 텍스트를 적용해야 할 경우 Accessibility 항목을 활성화 해야 한다.
+  * 대부분의 컨트롤러는 기본 값으로 Accessibility가 활성화 되어 있다. 
+  * 하지만 'image'객체는 비활성화 되어 있으므로 'image'객체에 대체 텍스트를 적용해야 할 경우 Accessibility 항목을 활성화 해야 한다.
 * 부가적인 설명이 필요할 경우에는 Hint속성을 활용하여 추가적인 정보를 제공한다.
 
 ##### UIAccessibility API등을 활용하여 직접 코드에 삽입하여 대체텍스트 제공

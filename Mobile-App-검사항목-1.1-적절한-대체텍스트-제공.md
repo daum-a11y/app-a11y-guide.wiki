@@ -112,6 +112,7 @@ AccessibilityHint : 추가적인 정보(부가설명)가 필요할 경우 제공
 
 ##### 대체 텍스트 적용하는 방법
 모든 객체에 ContentDescription 속성을 주어 해당 객체에 대한 설명을 TalkBack 음성으로 제공될 수 있도록 한다.
+
 | type | components |
 | --- | --- |
 | XML 속성 | android:contentDescription |

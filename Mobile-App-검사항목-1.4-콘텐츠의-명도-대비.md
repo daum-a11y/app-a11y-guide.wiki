@@ -57,11 +57,11 @@
 편집창 내부 placeholder 색상 조절 방법
 
 ##### UItextField (텍스트필드)
-**placeholder 제공방법**
+placeholder 제공방법
 ```
 _textfieldtext.placeholder=@"아이디";
 ```
-**색상 변경 방법**
+색상 변경 방법
 ```
 // 색상값 사용
 [_textfieldtext setValue:[UIColor blackColor] forKeyPath:@"_placeholderLabel.textColor"];
@@ -71,11 +71,11 @@ _textfieldtext.placeholder=@"아이디";
 ```
 
 ##### UIsearchBar (검색창)
-**placeholder 제공방법**
+placeholder 제공방법
 ```
 _searchtext.placeholder=@"검색";
 ```
-**색상 변경 방법**
+색상 변경 방법
 ```
 // 색상값 사용
 [_searchtext setValue:[UIColor blackColor] forKeyPath:@"_searchField.placeholderLabel.textColor"];

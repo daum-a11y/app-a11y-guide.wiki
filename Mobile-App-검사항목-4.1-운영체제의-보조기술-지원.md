@@ -77,7 +77,7 @@ iOS는 Accessibility API를 제공하며 UI Accessibility 속성을 활용할 �
 * [Apple developer - UIAccessibility](https://developer.apple.com/documentation/uikit/accessibility/uiaccessibility)
 * [Apple developer - Making Your iOS App Accessible](https://developer.apple.com/library/content/documentation/UserExperience/Conceptual/iPhoneAccessibility/Making_Application_Accessible/Making_Application_Accessible.html)
 
-#### TabelView의 Cell 생성 메서드에 AccessibilityTraitButton을 제공하는 방법
+#### 예) TabelView의 Cell 생성 메서드에 AccessibilityTraitButton을 제공하는 방법
 ```
 // Swift
 func tableView(tableView: UITableView, cellForRowAtIndexPath indexPath: NSIndexPath) -> UITableViewCell {
@@ -104,3 +104,6 @@ Accessibility Service, Accessibility Event, Accessibility API for customize, Eye
 특히 Eyes-free API는 오픈 소스로 시각장애인 등이 안드로이드용 모바일 기기를 활용할 수 있도록 Talkback 등을 제공하고 있다.
 
 * Button, ImageButton, CheckBox, RadioButton, Switch, ToggleButton 을 이용하면 객체 용도(Role)를 같이 읽어준다.
+
+개발 문서 문서 링크
+* [google developer - Making Apps More Accessible](https://developer.android.com/guide/topics/ui/accessibility/apps.html)

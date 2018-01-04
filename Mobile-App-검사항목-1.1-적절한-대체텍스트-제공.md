@@ -102,7 +102,9 @@ AccessibilityHint : 추가적인 정보(부가설명)가 필요할 경우 제공
 [ImageView setAccessibilityLabel:@"내용"];  
 [Controller   setAccessibilityHint:@"힌트제공"];  
 ```
-
+개발 문서 문서 링크
+* [accessibilityLabel](https://developer.apple.com/documentation/objectivec/nsobject/1615181-accessibilitylabel)
+* [accessibilityHint](https://developer.apple.com/documentation/uikit/uiaccessibilityelement/1619585-accessibilityhint)
 ### Android
 * XML을 활용하거나 또는 Java code를 활용하는 방법이 있다.
 

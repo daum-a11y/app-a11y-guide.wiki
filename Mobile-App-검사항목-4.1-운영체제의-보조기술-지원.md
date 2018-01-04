@@ -74,6 +74,7 @@ iOS는 Accessibility API를 제공하며 UI Accessibility 속성을 활용할 �
 
 * Traits 속성은 객체의 형태를 표시하는 속성으로 상태, 액션 등을 설명할 수 있다.
   * Button, Link, Search Field, Keyboard Key, Static Text, Image, Plays Sound, Selected, Summary Element, Updates Frequently, Not Enabled, None 등
+  * traits : https://developer.apple.com/documentation/uikit/accessibility/uiaccessibility/accessibility_traits
 
 개발 문서 문서 링크
 * [Apple developer - UIAccessibility](https://developer.apple.com/documentation/uikit/accessibility/uiaccessibility)

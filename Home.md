@@ -22,14 +22,10 @@ PC 중심으로 활용되던 IT 환경이 스마트폰이 보급이 늘어나 �
 
 
 ## 검사항목 구성
-모바일 앱 접근성 가이드는 4개의 원칙으로 구성되어 있습니다. 
+모바일 앱 접근성 가이드는 인식의 용이성, 운용의 용이성, 이해의 용이성, 견고성 등 4개의 원칙으로 구성되어 있습니다. 
 
-| 원칙 | 내용 |
-| ---- | ---- | 
-| 인식의 용이성 | 인식의 용이성은 사용자가 장애유무 등에 관계없이 애플리케이션의 모든 콘텐츠를 동등하게 인식할 수 있도록 제공하는 것을 의미합니다. |
-| 운용의 용이성 | 운용의 용이성은 사용자가 장애무 등에 관계없이 애플리케이션에서 제공하는 모든 기능들을 운용할 수 있게 제공하는 것을 의미합니다. |
-| 이해의 용이성 | 이해의 용이성은 사용자가 장애유무 등에 관계없이 애플리케이션에서 제공되는 콘텐츠를 이해할 수 있도록 제공하는 것을 의미합니다. |
-| 견고성 | 견고성은 사용자가 기술에 관계없이 애플리케이션에서 제공하는 콘텐츠를 이용할 수 있도록 제공하는 것을 의미합니다. |
+### 인식의 용이성
+인식의 용이성은 사용자가 장애유무 등에 관계없이 애플리케이션의 모든 콘텐츠를 동등하게 인식할 수 있도록 제공하는 것을 의미합니다.
 
 * [1.1 적절한 대체텍스트 제공](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-1.1-%EC%A0%81%EC%A0%88%ED%95%9C-%EB%8C%80%EC%B2%B4%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EA%B3%B5)
 * [1.2 자막, 수화 등의 제공](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-1.2-%EC%9E%90%EB%A7%89,-%EC%88%98%ED%99%94-%EB%93%B1%EC%9D%98-%EC%A0%9C%EA%B3%B5)
@@ -37,15 +33,37 @@ PC 중심으로 활용되던 IT 환경이 스마트폰이 보급이 늘어나 �
 * [1.4 콘텐츠의 명도 대비](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-1.4-%EC%BD%98%ED%85%90%EC%B8%A0%EC%9D%98-%EB%AA%85%EB%8F%84-%EB%8C%80%EB%B9%84)
 * [1.5 명확한 지시사항 제공](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-1.5-%EB%AA%85%ED%99%95%ED%95%9C-%EC%A7%80%EC%8B%9C%EC%82%AC%ED%95%AD-%EC%A0%9C%EA%B3%B5)
 * [1.6 다양한 알림 제공](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-1.6-%EB%8B%A4%EC%96%91%ED%95%9C-%EC%95%8C%EB%A6%BC-%EC%A0%9C%EA%B3%B5)
+
+### 운용의 용이성
+운용의 용이성은 사용자가 장애무 등에 관계없이 애플리케이션에서 제공하는 모든 기능들을 운용할 수 있게 제공하는 것을 의미합니다.
+
 * [2.1 초점 이동](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-2.1-%EC%B4%88%EC%A0%90-%EC%9D%B4%EB%8F%99)
 * [2.2 단순한 누르기 동작 지원](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-2.2-%EB%8B%A8%EC%88%9C%ED%95%9C-%EB%88%84%EB%A5%B4%EA%B8%B0-%EB%8F%99%EC%9E%91-%EC%A7%80%EC%9B%90)
 * [2.3 응답시간 조절](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-2.3-%EC%9D%91%EB%8B%B5%EC%8B%9C%EA%B0%84-%EC%A1%B0%EC%A0%88)
 * [2.4 컨트롤의 충분한 크기](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-2.4-%EC%BB%A8%ED%8A%B8%EB%A1%A4%EC%9D%98-%EC%B6%A9%EB%B6%84%ED%95%9C-%ED%81%AC%EA%B8%B0)
+
+### 이해의 용이성
+이해의 용이성은 사용자가 장애유무 등에 관계없이 애플리케이션에서 제공되는 콘텐츠를 이해할 수 있도록 제공하는 것을 의미합니다.
+
 * [3.1 오류정정안내](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-3.1-%EC%98%A4%EB%A5%98%EC%A0%95%EC%A0%95-%EC%95%88%EB%82%B4)
 * [3.2 사용자 인터페이스의 일관성](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-3.2-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%EC%9D%98-%EC%9D%BC%EA%B4%80%EC%84%B1)
 * [3.3 깜빡임과 번쩍임 사용 제한](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-3.3-%EA%B9%9C%EB%B9%A1%EC%9E%84%EA%B3%BC-%EB%B2%88%EC%A9%8D%EC%9E%84-%EC%82%AC%EC%9A%A9-%EC%A0%9C%ED%95%9C)
 * [3.4 사용자 요구에 따른 실행](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-3.4-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9A%94%EA%B5%AC%EC%97%90-%EB%94%B0%EB%A5%B8-%EC%8B%A4%ED%96%89)
+
+### 견고성 
+견고성은 사용자가 기술에 관계없이 애플리케이션에서 제공하는 콘텐츠를 이용할 수 있도록 제공하는 것을 의미합니다.
+
 * [4.1 운영체제의 보조기술 지원](https://github.com/daum-a11y/app-a11y-guide/wiki/Mobile-App-%EA%B2%80%EC%82%AC%ED%95%AD%EB%AA%A9-4.1-%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C%EC%9D%98-%EB%B3%B4%EC%A1%B0%EA%B8%B0%EC%88%A0-%EC%A7%80%EC%9B%90)
+
+## 모바일 애플리케이션 접근성 평가의 특징 및 한계
+기존의 웹 접근성 평가는 마크업 코드를 확인할 수 있어 코드 기반의 평가와 기능 테스트를 활용한 평가가 가능하였지만, 모바일 앱 접근성 평가의 경우 애플리케이션 특성상 개발 코드를 사용자가 확인하기 어렵습니다.
+
+이로 인해 모바일 앱 접근성 평가시 소프트웨어를 내부 구조나 작동 원리를 모르는 상태에서 실제 사용자 입장에서 동작을 검사하는 방법을 이용합니다.
+
+일반적으로 모바일 앱 접근성 평가는 사용성 테스트(Usability testing)에 가까운 형태로 평가되며, 현장에서의 경험이 있는 전문가가 실제 사용자 입장에서 평가하는 전문가 리뷰(Expert review) 방식으로 진행됩니다.
+
+이러한 전문가들은 사용자가 ‘**원하는 목적을 제대로 달성(Useful)**’ 하였는가와 ‘**가능한 편리하게 수행(Usable)**’하였는가 그리고 ‘**전반적인 사용 만족도(Satisfiable)**’는 어떠하였는가와 같은 관점에서 확인 합니다.
+
 
 ## 2016년 개정
 사내 가이드 2.0으로 업데이트에 따라 접근성 QA 과정에서 필요로 했던 항목과 국가표준 모바일 애플리케이션 접근성 지침 2.0에 맞춰 검사항목을 추가하였습니다.
